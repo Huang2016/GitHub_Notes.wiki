@@ -1,0 +1,1 @@
+This page described how you could contribute to the project.
